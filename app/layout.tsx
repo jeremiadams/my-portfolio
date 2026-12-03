@@ -19,13 +19,13 @@ const sans = Instrument_Sans({
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.jeremicoded.com"),
   title: {
-    default: "Jeremiah Adamu — Frontend engineer for AI products",
+    default: "Jeremiah Adamu — Fullstack engineer for AI products",
     template: "%s — Jeremiah Adamu",
   },
   description:
-    "Frontend-focused engineer who goes full-stack on AI-driven products. 6+ years of React and Next.js; lead engineer on an AI market-research platform serving brands across 6+ African markets.",
+    "Fullstack engineer. 6+ years of React and Next.js; lead engineer on an AI market-research platform serving brands across 6+ African markets.",
   openGraph: {
-    title: "Jeremiah Adamu — Frontend engineer for AI products",
+    title: "Jeremiah Adamu — Fullstack engineer for AI products",
     description:
       "Frontend-focused engineer who goes full-stack on AI-driven products.",
     url: "https://www.jeremicoded.com",

@@ -1,7 +1,7 @@
 export const profile = {
   name: "Jeremiah Adamu",
   mark: "jeremi.",
-  tagline: "Frontend-focused engineer. Full-stack on AI products.",
+  tagline: "Fullstack engineer",
   email: "jeremiadamss@gmail.com",
   location: "Lagos, Nigeria (Remote)",
   resume:
